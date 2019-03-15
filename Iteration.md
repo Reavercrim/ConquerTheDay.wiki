@@ -13,5 +13,5 @@
   - Create map db
 
 ## Art
-* Object
-  - Player default sprite
+* Player
+  - Default sprite
