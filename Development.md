@@ -1,2 +1,2 @@
 # Current Iteration
-[Iteration #1](../Iteration)
+[Iteration #1](Iteration)
