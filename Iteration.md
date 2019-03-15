@@ -11,7 +11,6 @@
   - Send movement input
 * Database
   - Create map db
-
 ## Art
 * Player
   - Default sprite
