@@ -4,7 +4,7 @@
   - Define map size
 ## System
 * Server
-  - Authentication users (discord api)
+  - Authentication users
   - Manage users positions
 * Client
   - Display map
